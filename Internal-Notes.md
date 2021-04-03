@@ -2,7 +2,7 @@
 
 | Entity | (Primary) Implementer | (Primary) Tester |
 | --- | --- | --- |
-| `User` | *Miroslav?* | **???** |
+| `User` | **???** | **???** |
 | `Court` | Pavel | **???** |
 | `Event` | Miroslav | **???** |
 | `Booking` | Miroslav | **???** |
