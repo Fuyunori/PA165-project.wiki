@@ -2,10 +2,10 @@
 
 | Entity | (Primary) Implementer | (Primary) Tester |
 | --- | --- | --- |
-| `User` | Ondra | **???** |
+| `User` | Ondra | Pavel |
 | `Court` | Pavel | Ondra |
-| `Event` | Miroslav | **???** |
-| `Booking` | Miroslav | **???** |
-| `Lesson` | Linh | **???** |
-| `Tournament` | Linh | **???** |
-| `Ranking` | Ondra | **???** |
+| `Event` | Miroslav | Linh |
+| `Booking` | Miroslav | Linh |
+| `Lesson` | Linh | Miroslav |
+| `Tournament` | Linh | Miroslav |
+| `Ranking` | Ondra | Pavel |
