@@ -9,5 +9,5 @@ The manager can CRUD events of type 2 and 3, while for type 1 users of the club 
 ## Use Case diagram
 ![Use Case diagram](https://github.com/Fuyunori/pa165-project/blob/main/diagrams/Use%20Case%20diagram.png?raw=true)
 
-##__ Class diagram _(analytical)_
+## Class diagram _(analytical)_
 ![Class diagram (analytical)](https://github.com/Fuyunori/pa165-project/blob/main/diagrams/Class%20diagram.png?raw=true)
