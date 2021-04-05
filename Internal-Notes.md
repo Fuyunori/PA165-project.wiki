@@ -3,7 +3,7 @@
 | Entity | (Primary) Implementer | (Primary) Tester |
 | --- | --- | --- |
 | `User` | Ondra | **???** |
-| `Court` | Pavel | **???** |
+| `Court` | Pavel | Ondra |
 | `Event` | Miroslav | **???** |
 | `Booking` | Miroslav | **???** |
 | `Lesson` | Linh | **???** |
